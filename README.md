@@ -97,6 +97,6 @@ npm run check                # HTML の静的チェック
 
 ## ライセンス
 
-MIT License © 2026 ISHIKAWA, Natsuki（[LICENSE](LICENSE)）
+Apache License 2.0 © 2026 ISHIKAWA, Natsuki（[LICENSE](LICENSE)）
 
 実行時に読み込む PDF.js（Apache-2.0）・Mammoth.js（BSD-2-Clause）は、それぞれのライセンスに従います。
