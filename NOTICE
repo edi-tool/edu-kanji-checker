@@ -9,3 +9,6 @@ License scope:
 - Original manuals and explanatory articles: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 - Project names and logos: All Rights Reserved; no trademark permission is granted.
 - Third-party materials remain subject to their respective licenses and notices.
+
+Third-party attribution:
+- Unicode Character Database, EquivalentUnifiedIdeograph-18.0.0.txt (2026-02-03), © 2026 Unicode, Inc. Source: https://www.unicode.org/Public/18.0.0/ucd/EquivalentUnifiedIdeograph.txt. The CJK radical mappings in kanji-normalize.js are an extracted and reformatted subset. Unicode-3.0: THIRD_PARTY_LICENSES/Unicode-3.0.txt; official terms: https://www.unicode.org/license.txt.
